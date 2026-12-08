@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tema 2 · Software e IA</title>
+<style>*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+:root{--a:#0f766e;--a2:#14b8a6;--ink:#0f2f2c;--tx:#334e4b;--mu:#5f7a77;--ln:#ccfbf1;--bg:#f0fdfa;--soft:#ecfdf5}
+body{font-family:Georgia,'Times New Roman',serif;color:var(--tx);line-height:1.65;background:linear-gradient(180deg,#f0fdfa 0,#fff 420px)}
+.w{max-width:1100px;margin:0 auto;padding:0 18px}
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln)}
+nav .w{display:flex;gap:8px;align-items:center;overflow-x:auto;padding-top:10px;padding-bottom:10px}
+nav b{color:var(--ink);font-size:14px;margin-right:6px;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;text-decoration:none;cursor:pointer;border:1px solid var(--a);background:var(--a);color:#fff;font:600 14px 'Segoe UI',Arial,sans-serif;padding:9px 18px;border-radius:2px;transition:.2s}
+.btn:hover{background:#115e59;transform:translateY(-1px);box-shadow:0 6px 14px rgba(15,118,110,.25)}
+.btn.g{background:#fff;color:var(--a)}.btn.g:hover{background:var(--soft)}
+nav .btn{padding:7px 15px;font-size:13.5px}nav .btn.on{background:var(--ink);border-color:var(--ink);color:#fff;pointer-events:none}
+.hero{padding:48px 0 40px}.hero .w{display:grid;grid-template-columns:1.25fr 1fr;gap:30px;align-items:center}
+.hero .in{background:linear-gradient(135deg,#ccfbf1,#d1fae5 55%,#cffafe);border:1px solid var(--ln);border-radius:2px;padding:42px 36px;box-shadow:0 14px 34px rgba(15,118,110,.12)}
+.hero .w.one{grid-template-columns:1fr}
+.badge{display:inline-block;background:#fff;color:var(--a);border:1px solid var(--ln);padding:5px 14px;border-radius:2px;font-size:12px;font-weight:700;letter-spacing:.8px;text-transform:uppercase}
+h1{color:var(--ink);font-size:clamp(25px,4vw,37px);line-height:1.2;margin:14px 0 10px}.hero p{color:var(--tx);font-size:16px;max-width:640px}
+.hero .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+#heroart{display:flex;justify-content:center}#heroart svg,#heroart img{width:100%;max-width:400px;height:auto;border-radius:2px}
+.idx{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 6px}.idx span{font-weight:700;color:var(--ink);font-size:14px;margin-right:4px}
+.idx a{text-decoration:none;font-size:13.5px;font-weight:600;color:var(--a);background:#fff;border:1px solid var(--ln);padding:6px 14px;border-radius:2px;transition:.2s}.idx a:hover{background:var(--soft)}
+section{padding:34px 0 4px;scroll-margin-top:60px}
+h2{color:var(--ink);font-size:24px;display:flex;align-items:center;gap:10px}h2 i{font-style:normal;display:inline-flex;width:34px;height:34px;border-radius:2px;background:linear-gradient(135deg,var(--a),var(--a2));color:#fff;font-size:16px;align-items:center;justify-content:center}
+.bar{width:56px;height:4px;border-radius:2px;background:linear-gradient(90deg,var(--a),var(--a2));margin:8px 0 16px}
+h3{color:var(--ink);font-size:17px;margin:22px 0 10px}.sub{color:var(--mu);font-size:14.5px;margin-bottom:14px}
+.card{background:#fff;border:1px solid var(--ln);border-radius:2px;padding:24px;box-shadow:0 4px 16px rgba(15,118,110,.06)}.card p+p{margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.grid.s{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}.grid.l{grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px}
+.it{background:#fff;border:1px solid var(--ln);border-top:4px solid var(--a);border-radius:2px;padding:18px;font-size:14px;transition:.2s}
+.it:hover{transform:translateY(-4px);box-shadow:0 12px 22px rgba(15,118,110,.13)}
+.it h4{color:var(--ink);font-size:15.5px;margin-bottom:5px}.it .ic{font-size:24px;display:block;margin-bottom:6px}
+.it.t2{border-top-color:var(--a2)}.it.t3{border-top-color:#0891b2}
+.tb{overflow-x:auto;border:1px solid var(--ln);border-radius:2px;background:#fff}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:600px}
+th{background:linear-gradient(135deg,var(--a),var(--a2));color:#fff;text-align:left;padding:12px}td{padding:12px;border-bottom:1px solid var(--ln);vertical-align:top}
+tr:nth-child(even) td{background:var(--bg)}tr:last-child td{border-bottom:0}
+.note{background:var(--soft);border-left:4px solid var(--a);border-radius:2px;padding:13px 17px;font-size:14px;margin-top:14px}
+ul.l{padding-left:20px;font-size:14px}ul.l li{margin-bottom:6px}code{background:#ccfbf1;color:#115e59;padding:1px 6px;border-radius:2px;font-size:13px}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;counter-reset:s}
+.flow>div{position:relative;background:#fff;border:1px solid var(--ln);border-radius:2px;padding:16px;font-size:13.5px;counter-increment:s}
+.flow>div:before{content:counter(s);display:flex;width:28px;height:28px;border-radius:50%;background:var(--a);color:#fff;font-weight:700;font-size:14px;align-items:center;justify-content:center;margin-bottom:8px}
+.flow b{display:block;color:var(--ink);margin-bottom:3px}
+.map{display:flex;flex-direction:column;align-items:center;gap:0}
+.map .root{background:linear-gradient(135deg,var(--a),var(--a2));color:#fff;font-weight:700;padding:14px 26px;border-radius:2px;text-align:center;box-shadow:0 8px 18px rgba(15,118,110,.25)}
+.map .stem{width:2px;height:22px;background:var(--a)}
+.map .kids{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;width:100%;border-top:2px solid var(--a);padding-top:22px;position:relative}
+.map .kid{background:#fff;border:2px solid var(--a);border-radius:2px;padding:14px;font-size:13.5px}.map .kid b{display:block;color:var(--ink);font-size:15px;margin-bottom:4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.chips span{background:var(--soft);color:#115e59;border:1px solid var(--ln);padding:3px 11px;border-radius:2px;font-size:12.5px;font-weight:600}
+.svgbox{background:#fff;border:1px solid var(--ln);border-radius:2px;padding:14px;overflow-x:auto}.svgbox svg{width:100%;min-width:560px;height:auto;display:block}
+.vid{background:#fff;border:1px solid var(--ln);border-radius:2px;overflow:hidden}.vid .fr{position:relative;aspect-ratio:16/9;background:linear-gradient(135deg,#ccfbf1,#cffafe);display:flex;align-items:center;justify-content:center}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.vid .pl{width:62px;height:62px;border-radius:50%;background:#fff;color:#dc2626;display:flex;align-items:center;justify-content:center;font-size:26px;box-shadow:0 6px 16px rgba(0,0,0,.15)}
+.vid .tx{padding:14px 16px}.vid h4{color:var(--ink);font-size:15px;margin-bottom:8px}
+.pdf{background:#fff;border:1px solid var(--ln);border-radius:2px;padding:18px}.pdf h4{color:var(--ink);font-size:15.5px}.pdf p{font-size:13.5px;color:var(--mu);margin:4px 0 12px}
+.pdf .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.pdf .btn{padding:7px 14px;font-size:13px}.soon{font-size:12.5px;font-weight:700;color:var(--mu);background:var(--bg);border:1px dashed #5eead4;padding:5px 12px;border-radius:2px}
+.viewer{display:none;margin-top:12px}.viewer.open{display:block}.viewer iframe{width:100%;height:480px;border:1px solid var(--ln);border-radius:2px}
+.links a{display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--ln);border-radius:2px;padding:12px 16px;font-size:14px;font-weight:600;transition:.2s}
+.links a:hover{border-color:var(--a);background:var(--soft)}.links small{display:block;font-weight:400;color:var(--mu)}
+.pn{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:44px}
+footer{margin-top:44px;background:linear-gradient(135deg,#ccfbf1,#d1fae5);border-top:1px solid var(--ln);text-align:center;padding:26px 18px;font-size:14px;color:var(--tx)}footer b{color:var(--ink)}
+h1,h2,h3,h4,.map .root,nav b,.pdf h4,.vid h4{font-family:Georgia,'Times New Roman',serif;font-weight:700}
+h1{font-size:clamp(28px,4.4vw,42px);letter-spacing:-.5px}
+h2{font-size:26px;border-bottom:1px solid var(--ln);padding-bottom:10px}
+.bar{display:none}
+.badge,.btn,.chips span,th,td,.idx a,.soon,.note,.flow,.links a,.sub{font-family:'Segoe UI',Roboto,Arial,sans-serif}
+.badge{border-radius:0;border-width:0 0 2px 0;background:transparent;padding:0 0 4px;color:var(--a);letter-spacing:2px}
+.hero .in{border:1px solid #99f6e4;border-left:6px solid var(--a);box-shadow:none}
+.card,.it,.vid,.pdf,.tb,.svgbox,.flow>div,.links a,.map .kid{box-shadow:none}
+.it{border-top-width:3px}.it:hover{transform:none;box-shadow:0 0 0 1px var(--a)}
+.flow>div:before{border-radius:0}h2 i{border-radius:0}
+.map .root{border-radius:0;box-shadow:none}.map .kids{border-top-width:1px}.map .stem{width:1px}
+.chips span{border-radius:0}.idx a{border-radius:0}
+.btn:hover{transform:none;box-shadow:none}
+footer{background:#134e4a;color:#ccfbf1;border:0}footer b{color:#fff}
+p{text-align:left}
+main{counter-reset:sc}
+h2 i:before{counter-increment:sc;content:counter(sc,decimal-leading-zero)}
+h2 i{background:none;color:var(--a);border:1px solid var(--a);width:auto;height:auto;padding:3px 9px;font:700 13px 'Segoe UI',Arial,sans-serif;letter-spacing:1px}
+.it .ic:empty{display:none}
+.vid .pl:after{content:"";border-left:20px solid #0f766e;border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:6px}
+.links a:after{content:"A";margin-left:auto;color:var(--a);font-size:22px}
+#heroart{width:100%;display:block;border:1px solid #99f6e4}
+#heroart svg,#heroart img{width:100%;max-width:none;height:clamp(130px,20vw,220px);border-radius:0;object-fit:cover;display:block}
+.hero .w{gap:0}.hero .in{border-bottom:0}
+@media(max-width:760px){.hero .w{grid-template-columns:1fr}.hero .in{padding:30px 22px}#heroart{order:-1}.viewer iframe{height:360px}}</style></head><body>
+<nav><div class="w"><b>TIC · TecNM Pachuca</b><a class="btn g" data-go="inicio" href="index.html"> Inicio</a><a class="btn g" data-go="tema1" href="tema1.html">Tema 1</a><a class="btn g on" data-go="tema2" href="tema2.html">Tema 2</a><a class="btn g" data-go="tema3" href="tema3.html">Tema 3</a><a class="btn g" data-go="tema4" href="tema4.html">Tema 4</a></div></nav>
+<header class="hero"><div class="w one"><div class="in"><span class="badge">Unidad 2</span><h1>Tipos de Software y Herramientas de Inteligencia Artificial</h1><p>Clasificación funcional de los sistemas lógicos de computación y ecosistema actual de plataformas impulsadas por IA.</p><div class="acts"><a class="btn" href="#recursos">PDF y videos</a><a class="btn g" data-go="tema3" href="tema3.html">Siguiente tema →</a></div></div><div id="heroart"><svg viewBox="0 0 1100 220" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" font-family="Georgia,serif" font-size="15"><defs><linearGradient id="bg" x1="0" x2="1"><stop offset="0" stop-color="#ccfbf1"/><stop offset="1" stop-color="#ecfeff"/></linearGradient><pattern id="gr" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#99f6e4" stroke-width="1"/></pattern></defs><rect width="1100" height="220" fill="url(#bg)"/><rect width="1100" height="220" fill="url(#gr)" opacity=".7"/><rect x="290" y="20" width="520" height="40" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/><text x="550" y="46" fill="#134e4a" text-anchor="middle" font-weight="700">Usuario</text><rect x="290" y="68" width="520" height="40" fill="#ecfdf5" stroke="#0f766e" stroke-width="1.5"/><text x="550" y="94" fill="#134e4a" text-anchor="middle" font-weight="700">Aplicaciones: ofimática, bases de datos, IDEs</text><rect x="290" y="116" width="520" height="40" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.5"/><text x="550" y="142" fill="#134e4a" text-anchor="middle" font-weight="700">Sistema operativo</text><rect x="290" y="164" width="520" height="40" fill="#99f6e4" stroke="#0f766e" stroke-width="1.5"/><text x="550" y="190" fill="#134e4a" text-anchor="middle" font-weight="700">Hardware</text></svg></div></div></header>
+<main class="w"><div class="idx"><span>Índice:</span><a href="#software">Software</a><a href="#ia">Herramientas de IA</a><a href="#recursos">Recursos</a></div><section id="software"><h2><i></i>Clasificación del software</h2><div class="bar"></div><p class="sub">El software es el conjunto de instrucciones y algoritmos que indican al hardware cómo ejecutar tareas, gestionar datos y automatizar procesos.</p><div class="map"><div class="root">Software</div><div class="stem"></div><div class="kids"><div class="kid"><b> Sistemas operativos</b>Gestionan memoria, almacenamiento, periféricos e interfaz usuario-hardware.<div class="chips"><span>Windows</span><span>macOS</span><span>Linux</span><span>Android</span><span>iOS</span></div></div><div class="kid"><b> Ofimático</b>Productividad diaria: texto, cálculo, presentaciones y bases de datos locales.<div class="chips"><span>Word / Docs</span><span>Excel / Sheets</span><span>PowerPoint / Slides</span><span>Access</span></div></div><div class="kid"><b> Bases de datos</b>Almacenan, organizan y recuperan información con SQL.<div class="chips"><span>MySQL</span><span>PostgreSQL</span><span>Oracle</span><span>SQL Server</span><span>phpMyAdmin</span></div></div><div class="kid"><b> Programación</b>Utilidades para crear aplicaciones: editores, compiladores, depuradores e IDEs.<div class="chips"><span>VS Code</span><span>Eclipse</span><span>NetBeans</span><span>Notepad++</span></div></div><div class="kid"><b> Multimedia</b>Crear, editar y reproducir video, audio e imagen.<div class="chips"><span>Premiere Pro</span><span>Final Cut</span><span>Ableton Live</span><span>FL Studio</span><span>Photoshop</span><span>GIMP</span></div></div><div class="kid"><b> Otros tipos</b>Gestión empresarial, comunicación, educativo y videojuegos.<div class="chips"><span>Contabilidad</span><span>Zoom</span><span>Skype</span><span>Edmodo</span></div></div></div></div></section><section id="ia"><h2><i></i>Herramientas de inteligencia artificial</h2><div class="bar"></div><p class="sub">Organizadas por ámbito de aplicación (24 herramientas del tema).</p><div class="grid l"><div class="it"><h4> Estudio y aprendizaje</h4><ul class="l"><li><b>Socratic</b> — explica problemas paso a paso</li><li><b>Tutor.ai</b> — apoyo con el contenido de aprendizaje</li><li><b>WolframAlpha</b> — motor de respuestas computacional</li><li><b>Gradescope</b> — evaluación y calificación asistida</li></ul></div><div class="it t2"><h4> Escritura y plagio</h4><ul class="l"><li><b>Grammarly</b> — corrección de escritura y estilo</li><li><b>Copyscape</b> — verificador de plagio con IA</li><li><b>Jasper</b> — asistente de redacción</li><li><b>Anyword</b> — redacción basada en datos</li></ul></div><div class="it t3"><h4> Investigación y bibliografía</h4><ul class="l"><li><b>Zotero</b> — gestor de referencias</li><li><b>Mendeley</b> — gestor de referencias y red académica</li><li><b>Cite This For Me</b> — genera citas automáticamente</li></ul></div><div class="it"><h4> Voz, audio y reuniones</h4><ul class="l"><li><b>Nuance</b> — reconocimiento de voz (dictado)</li><li><b>Murf</b> — texto a voz</li><li><b>Speechify</b> — convierte texto en voz</li><li><b>LOVO.ai</b> — texto a voz y generador de voces</li><li><b>Synthesys</b> — voz en off y video</li><li><b>Fireflies</b> — asistente de reuniones con NLP</li></ul></div><div class="it t2"><h4> Video, imagen y presentaciones</h4><ul class="l"><li><b>Pictory</b> — genera video con IA</li><li><b>Aragon</b> — fotos con IA</li><li><b>Plus AI</b> — crea diapositivas</li></ul></div><div class="it t3"><h4> Web y negocios</h4><ul class="l"><li><b>Chatbase</b> — chatbot con tus documentos</li><li><b>Tidio</b> — chatbots de atención al cliente</li><li><b>Feathery</b> — formularios inteligentes</li><li><b>Jason AI</b> — plataforma de ventas (Reply)</li></ul></div></div></section><section id="recursos"><h2><i></i>Recursos del tema</h2><div class="bar"></div><h3>Presentaciones en PDF</h3><div class="grid l" data-pdfs="software,ia"></div><h3>Videos relacionados</h3><div class="grid" data-vids="t2a,t2b"></div><h3>Enlaces de consulta</h3><div class="grid links"><a target="_blank" rel="noopener" href="https://www.zotero.org"><span>Zotero<small>Gestor de referencias gratuito</small></span></a><a target="_blank" rel="noopener" href="https://www.grammarly.com"><span>Grammarly<small>Corrector de escritura</small></span></a><a target="_blank" rel="noopener" href="https://www.wolframalpha.com"><span>WolframAlpha<small>Motor de conocimiento computacional</small></span></a><a target="_blank" rel="noopener" href="https://www.mendeley.com"><span>Mendeley<small>Gestor de referencias</small></span></a></div></section><div class="pn"><a class="btn g" data-go="tema1" href="tema1.html">← Tema 1: Conceptos básicos de las TIC</a><a class="btn" data-go="tema3" href="tema3.html">Tema 3: Redes, IP y acceso remoto →</a></div></main>
+<footer><b>Introducción a las TIC</b> · Tecnológico Nacional de México, Campus Pachuca<br>Dr. Salvador Martínez Pagola · Departamento de Sistemas y Computación</footer>
+<script>
+/* ===== CONFIGURACIÓN (edita solo esta parte) =====
+ paginas : enlaces de tus páginas en Google Sites (copia la URL de cada página)
+ pdfs    : ID del archivo en Google Drive (lo que está entre /d/ y /view en el enlace). El PDF debe estar compartido: "Cualquier persona con el enlace"
+ videos  : ID del video de YouTube (lo que va después de v= en el enlace). Si lo dejas vacío, se muestra un botón que busca el tema en YouTube
+ imagenPortada : enlace de una imagen para la portada (opcional) */
+const CONFIG={
+ paginas:{inicio:"",tema1:"",tema2:"",tema3:"",tema4:""},
+ imagenPortada:"",
+ pdfs:{tema1:"",software:"",ia:"",ip:"",chrome:"",spacedesk:"",ecommerce:""},
+ videos:{t1a:"",t1b:"",t2a:"",t2b:"",t3a:"",t3b:"",t3c:"",t4a:"",t4b:"",t4c:""}
+};
+
+const D={"pdfs": {"tema1": ["Tema 1 · Conceptos básicos de las TIC", "Presentación completa: características, recursos telemáticos y arquitectura del computador (60 diapositivas)."], "software": ["Tema 2 · Tipos de software", "Ofimático, bases de datos, sistemas operativos, programación, multimedia y otros."], "ia": ["Tema 2 · Herramientas de IA", "24 herramientas de inteligencia artificial para estudiantes y empresas."], "ip": ["Tema 3 · Direcciones IP", "IP pública, privada y homologada, y herramientas de rastreo."], "chrome": ["Escritorio Remoto de Chrome", "Qué es, ventajas y configuración paso a paso en PC y móvil."], "spacedesk": ["SpaceDesk", "Convierte otro dispositivo en monitor secundario: instalación y usos."], "ecommerce": ["Tema 4 · E-Commerce", "Modalidades, amenazas, marketing digital, CRM y ERP."]}, "vids": {"t1a": ["¿Qué son las TIC y cuáles son sus características?", "qué son las TIC características tecnologías de la información"], "t1b": ["Arquitectura de Von Neumann explicada", "arquitectura de von neumann explicada CPU memoria buses"], "t2a": ["Tipos de software y sistemas operativos", "tipos de software sistemas operativos ofimática explicados"], "t2b": ["Herramientas de IA para estudiantes", "herramientas de inteligencia artificial para estudiantes"], "t3a": ["IP pública vs IP privada", "diferencia ip pública ip privada explicado"], "t3b": ["Cómo usar Escritorio Remoto de Chrome", "cómo usar escritorio remoto de chrome tutorial"], "t3c": ["SpaceDesk: tu tablet como segundo monitor", "spacedesk tutorial segundo monitor tablet"], "t4a": ["Comercio electrónico y sus modalidades", "qué es el comercio electrónico B2B B2C C2C modalidades"], "t4b": ["Diferencia entre CRM y ERP", "diferencia entre CRM y ERP explicado"], "t4c": ["Amenazas informáticas: phishing, malware y DDoS", "amenazas informáticas phishing malware ddos explicado"]}};
+const $=s=>document.querySelectorAll(s);
+$('[data-go]').forEach(a=>{const u=CONFIG.paginas[a.dataset.go];if(u)a.href=u;a.target='_top'});
+if(CONFIG.imagenPortada){const h=document.getElementById('heroart');if(h)h.innerHTML='<img alt="Portada" src="'+CONFIG.imagenPortada+'">'}
+const dv=(id,m)=>'https://drive.google.com/file/d/'+id+'/'+m;
+$('[data-pdfs]').forEach(b=>{b.innerHTML=b.dataset.pdfs.split(',').map(k=>{const p=D.pdfs[k],id=CONFIG.pdfs[k];
+ const act=id?'<button class="btn" onclick="tg(this,\''+id+'\')">Ver aquí</button><a class="btn g" target="_blank" rel="noopener" href="'+dv(id,'view')+'">Abrir / descargar</a>':'<span class="soon">Próximamente</span>';
+ return '<div class="pdf"><h4> '+p[0]+'</h4><p>'+p[1]+'</p><div class="row">'+act+'</div><div class="viewer"></div></div>'}).join('')});
+function tg(btn,id){const v=btn.closest('.pdf').querySelector('.viewer');if(!v.firstChild)v.innerHTML='<iframe loading="lazy" src="'+dv(id,'preview')+'"></iframe>';v.classList.toggle('open');btn.textContent=v.classList.contains('open')?'Ocultar':'Ver aquí'}
+$('[data-vids]').forEach(b=>{b.innerHTML=b.dataset.vids.split(',').map(k=>{const v=D.vids[k],id=CONFIG.videos[k];
+ const fr=id?'<iframe loading="lazy" allowfullscreen title="'+v[0]+'" src="https://www.youtube-nocookie.com/embed/'+id+'"></iframe>':'<div class="pl"></div>';
+ const lk=id?'':'<a class="btn g" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query='+encodeURIComponent(v[1])+'">Buscar en YouTube</a>';
+ return '<div class="vid"><div class="fr">'+fr+'</div><div class="tx"><h4>'+v[0]+'</h4>'+lk+'</div></div>'}).join('')});
+
+</script></body></html>

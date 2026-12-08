@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tema 1 · Conceptos básicos de las TIC</title>
+  <meta name="description" content="Conceptos básicos de las TIC: características, aplicaciones informáticas, recursos telemáticos, arquitectura de Von Neumann y funcionamiento de la CPU.">
+  <meta name="theme-color" content="#0f4c4c">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <div class="topbar">
+    <div class="wrap">
+      <span><strong>Tecnológico Nacional de México</strong> · Campus Pachuca</span>
+      <span class="topbar-right">Departamento de Sistemas y Computación</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" data-page="inicio">
+        <span class="brand-mark" aria-hidden="true">TIC</span>
+        <span class="brand-text">
+          <strong>Portafolio TIC</strong>
+          <span>Introducción a las TIC</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="index.html" data-page="inicio">Inicio</a>
+        <a class="is-active" href="tema1.html" data-page="tema1" aria-current="page">Tema 1</a>
+        <a href="tema2.html" data-page="tema2">Tema 2</a>
+        <a href="tema3.html" data-page="tema3">Tema 3</a>
+        <a href="tema4.html" data-page="tema4">Tema 4</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div>
+            <p class="eyebrow">Unidad 1 · Fundamentos</p>
+            <h1>Conceptos Básicos de las TIC y Arquitectura del Computador</h1>
+            <p class="lead">
+              Fundamentos teóricos de las tecnologías de la información, servicios
+              telemáticos en red y funcionamiento interno del hardware.
+            </p>
+            <div class="hero-actions">
+              <a class="btn" href="#recursos">PDF y videos</a>
+              <a class="btn btn--ghost" href="tema2.html" data-page="tema2">Siguiente tema</a>
+            </div>
+          </div>
+          <div class="hero-art">
+            <svg viewBox="0 0 900 620" role="img" aria-label="Esquema de la arquitectura de Von Neumann con CPU, memoria, almacenamiento y entrada y salida" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <pattern id="grid1" width="30" height="30" patternUnits="userSpaceOnUse">
+                  <path d="M30 0H0V30" fill="none" stroke="#dbe5e1" stroke-width="1"/>
+                </pattern>
+                <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#f8faf8"/>
+                  <stop offset="1" stop-color="#eef4f1"/>
+                </linearGradient>
+              </defs>
+              <rect width="900" height="620" fill="url(#bg1)"/>
+              <rect width="900" height="620" fill="url(#grid1)" opacity=".65"/>
+              <rect x="120" y="70" width="660" height="225" fill="#f8faf8" stroke="#0f4c4c" stroke-width="2"/>
+              <text x="148" y="103" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" fill="#0f4c4c">CPU · UNIDAD CENTRAL DE PROCESO</text>
+              <g font-family="'Segoe UI', Arial, sans-serif">
+                <rect x="148" y="126" width="190" height="140" fill="#fff" stroke="#0f4c4c" stroke-width="1.5"/>
+                <text x="243" y="182" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#102b2b">Unidad de Control</text>
+                <text x="243" y="208" text-anchor="middle" font-size="15" fill="#5f7a77">decodifica y gobierna</text>
+                <text x="243" y="228" text-anchor="middle" font-size="15" fill="#5f7a77">el flujo de ejecución</text>
+
+                <rect x="355" y="126" width="190" height="140" fill="#fff" stroke="#1b7a70" stroke-width="1.5"/>
+                <text x="450" y="186" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#102b2b">ALU</text>
+                <text x="450" y="210" text-anchor="middle" font-size="15" fill="#5f7a77">operaciones aritméticas</text>
+                <text x="450" y="230" text-anchor="middle" font-size="15" fill="#5f7a77">y lógicas</text>
+
+                <rect x="562" y="126" width="190" height="140" fill="#fff" stroke="#b08d57" stroke-width="1.5"/>
+                <text x="657" y="182" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#102b2b">Registros</text>
+                <text x="657" y="208" text-anchor="middle" font-size="15" fill="#5f7a77">PC · IR · STATUS</text>
+                <text x="657" y="228" text-anchor="middle" font-size="15" fill="#5f7a77">acumuladores · SP</text>
+              </g>
+              <path d="M450 295v42" stroke="#0f4c4c" stroke-width="3"/>
+              <rect x="120" y="337" width="660" height="48" fill="#0f4c4c"/>
+              <text x="450" y="367" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" fill="#fff" letter-spacing=".5">BUS DEL SISTEMA · DIRECCIONES · DATOS · CONTROL</text>
+              <g stroke="#0f4c4c" stroke-width="2">
+                <path d="M240 385v36"/>
+                <path d="M450 385v36"/>
+                <path d="M660 385v36"/>
+              </g>
+              <g font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#102b2b" text-anchor="middle">
+                <rect x="148" y="421" width="184" height="72" fill="#fff" stroke="#0f4c4c" stroke-width="1.5"/>
+                <text x="240" y="462">Memoria principal</text>
+                <rect x="358" y="421" width="184" height="72" fill="#fff" stroke="#1b7a70" stroke-width="1.5"/>
+                <text x="450" y="462">Almacenamiento</text>
+                <rect x="568" y="421" width="184" height="72" fill="#fff" stroke="#b08d57" stroke-width="1.5"/>
+                <text x="660" y="462">Entrada / Salida</text>
+              </g>
+              <text x="450" y="548" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#6a7f7b" letter-spacing="1.5">MODELO DE PROGRAMA ALMACENADO · VON NEUMANN</text>
+            </svg>
+          </div>
+        </div>
+
+        <dl class="hero-meta">
+          <div>
+            <dt>Tema</dt>
+            <dd>1 de 4 · Fundamentos</dd>
+          </div>
+          <div>
+            <dt>Recurso principal</dt>
+            <dd>PDF 7 · 60 páginas</dd>
+          </div>
+          <div>
+            <dt>Apoyo audiovisual</dt>
+            <dd>2 videos sugeridos</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <section class="section" id="concepto">
+        <div class="section-head">
+          <span class="section-num" aria-hidden="true">01</span>
+          <h2>Concepto de las TIC</h2>
+        </div>
+        <div class="card">
+          <p>
+            Las TIC se desarrollan a partir de los avances científicos en
+            <b>informática, microelectrónica y telecomunicaciones</b>. Existen múltiples
+            definiciones, pero todas giran alrededor de esos tres medios básicos, no solo
+            de manera aislada sino de forma interactiva e interconexionada, lo que permite
+            nuevas realidades comunicativas.
+          </p>
+        </div>
+
+        <h3>Paradigma tecnológico (Jordi Adell)</h3>
+        <div class="grid">
+          <article class="tile tile--soft">
+            <h4>La información es la materia prima</h4>
+            <p>Las TIC trabajan sobre información que se procesa para crear nueva información.</p>
+          </article>
+          <article class="tile tile--soft">
+            <h4>Flexibilidad</h4>
+            <p>Capacidad de reconfigurarse, permitiendo fluidez organizativa.</p>
+          </article>
+          <article class="tile tile--soft">
+            <h4>Cambio de paradigma</h4>
+            <p>Para Adell, sus características producen un nuevo modelo social y tecnológico integrador.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="caracteristicas">
+        <div class="section-head">
+          <span class="section-num" aria-hidden="true">02</span>
+          <h2>Características de las TIC</h2>
+        </div>
+        <p class="section-sub">Según Cabero (1998), las TIC comparten un conjunto de rasgos distintivos.</p>
+        <div class="grid grid--3">
+          <article class="tile">
+            <h4>Inmaterialidad</h4>
+            <p>Su materia prima es información digital, creada y transmitida sin soporte físico.</p>
+          </article>
+          <article class="tile">
+            <h4>Interactividad</h4>
+            <p>Intercambio bidireccional usuario-ordenador; adapta los recursos a cada necesidad.</p>
+          </article>
+          <article class="tile">
+            <h4>Interconexión</h4>
+            <p>Informática + telecomunicaciones = telemática; genera nuevos servicios.</p>
+          </article>
+          <article class="tile">
+            <h4>Instantaneidad</h4>
+            <p>Transferencia de datos entre puntos lejanos en tiempo real.</p>
+          </article>
+          <article class="tile">
+            <h4>Digitalización</h4>
+            <p>Codificación binaria universal de texto, audio, imagen y video.</p>
+          </article>
+          <article class="tile">
+            <h4>Innovación y automatización</h4>
+            <p>Evolución constante y manejo automatizado de grandes volúmenes de datos.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="telematica">
+        <div class="section-head">
+          <span class="section-num" aria-hidden="true">03</span>
+          <h2>Aplicaciones informáticas y recursos telemáticos</h2>
+        </div>
+        <p class="section-sub">
+          Clasificación de los recursos TIC según su forma de procesamiento y comunicación.
+        </p>
+        <div class="map">
+          <div class="map-root">Recursos TIC</div>
+          <div class="map-stem" aria-hidden="true"></div>
+          <div class="map-kids">
+            <div class="map-kid">
+              <b>Aplicaciones informáticas</b>
+              Off-line, procesamiento local sin red.
+              <div class="chips">
+                <span>Procesador de texto</span>
+                <span>Hoja de cálculo</span>
+                <span>Bases de datos</span>
+                <span>Software contable</span>
+                <span>Estadístico</span>
+              </div>
+            </div>
+            <div class="map-kid">
+              <b>Acceso a recursos en red</b>
+              Modelo cliente-servidor.
+              <div class="chips">
+                <span>WWW / HTTP</span>
+                <span>Buscadores</span>
+                <span>FTP</span>
+                <span>Telnet</span>
+              </div>
+            </div>
+            <div class="map-kid">
+              <b>Comunicación asíncrona</b>
+              En diferido, sin conexión simultánea.
+              <div class="chips">
+                <span>E-mail</span>
+                <span>Listas (List)</span>
+                <span>Newsgroups / foros</span>
+              </div>
+            </div>
+            <div class="map-kid">
+              <b>Comunicación síncrona</b>
+              En tiempo real.
+              <div class="chips">
+                <span>IRC (chat)</span>
+                <span>Audioconferencia</span>
+                <span>Videoconferencia</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="note">
+          <b>FTP</b> intercambia archivos entre ordenadores; <b>Telnet</b> permite usar los
+          recursos de un ordenador remoto.
+        </div>
+      </section>
+
+      <section class="section" id="von-neumann">
+        <div class="section-head">
+          <span class="section-num" aria-hidden="true">04</span>
+          <h2>Organización general de un computador</h2>
+        </div>
+        <p class="section-sub">
+          Modelo de <b>programa almacenado</b> en memoria principal, con componentes unidos
+          por el bus del sistema.
+        </p>
+        <div class="svg-panel">
+          <svg viewBox="0 0 640 330" role="img" aria-label="Diagrama de bloques de la arquitectura de Von Neumann" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Arial, sans-serif" font-size="14">
+            <rect x="10" y="10" width="620" height="160" rx="2" fill="#f8faf8" stroke="#0f4c4c" stroke-width="2"/>
+            <text x="28" y="34" font-weight="700" fill="#0f4c4c">CPU · Unidad Central de Proceso</text>
+            <rect x="30" y="52" width="170" height="96" rx="2" fill="#fff" stroke="#0f4c4c"/>
+            <text x="115" y="88" text-anchor="middle" font-weight="700" fill="#102b2b">Unidad de Control</text>
+            <text x="115" y="110" text-anchor="middle" fill="#5f7a77" font-size="12">decodifica y gobierna</text>
+            <text x="115" y="128" text-anchor="middle" fill="#5f7a77" font-size="12">el flujo de ejecución</text>
+            <rect x="235" y="52" width="170" height="96" rx="2" fill="#fff" stroke="#1b7a70"/>
+            <text x="320" y="88" text-anchor="middle" font-weight="700" fill="#102b2b">ALU</text>
+            <text x="320" y="110" text-anchor="middle" fill="#5f7a77" font-size="12">operaciones aritméticas</text>
+            <text x="320" y="128" text-anchor="middle" fill="#5f7a77" font-size="12">y lógicas (AND, OR, NOT)</text>
+            <rect x="440" y="52" width="170" height="96" rx="2" fill="#fff" stroke="#b08d57"/>
+            <text x="525" y="88" text-anchor="middle" font-weight="700" fill="#102b2b">Registros</text>
+            <text x="525" y="110" text-anchor="middle" fill="#5f7a77" font-size="12">PC · IR · STATUS</text>
+            <text x="525" y="128" text-anchor="middle" fill="#5f7a77" font-size="12">Acumuladores · SP</text>
+            <path d="M320 170v28" stroke="#0f4c4c" stroke-width="3"/>
+            <rect x="10" y="198" width="620" height="38" rx="2" fill="#0f4c4c"/>
+            <text x="320" y="222" text-anchor="middle" fill="#fff" font-weight="700">BUS DEL SISTEMA · Direcciones · Datos · Control</text>
+            <g stroke="#0f4c4c" stroke-width="3">
+              <path d="M105 236v30"/>
+              <path d="M320 236v30"/>
+              <path d="M535 236v30"/>
+            </g>
+            <rect x="30" y="266" width="150" height="48" rx="2" fill="#fff" stroke="#0f4c4c"/>
+            <text x="105" y="295" text-anchor="middle" font-weight="700" fill="#102b2b">Memoria principal</text>
+            <rect x="245" y="266" width="150" height="48" rx="2" fill="#fff" stroke="#1b7a70"/>
+            <text x="320" y="295" text-anchor="middle" font-weight="700" fill="#102b2b">Almacenamiento</text>
+            <rect x="460" y="266" width="150" height="48" rx="2" fill="#fff" stroke="#b08d57"/>
+            <text x="535" y="295" text-anchor="middle" font-weight="700" fill="#102b2b">Entrada / Salida</text>
+          </svg>
+        </div>
+
+        <h3>Las cuatro funcionalidades básicas</h3>
+        <div class="grid grid--4">
+          <article class="tile tile--soft">
+            <h4>Procesamiento de datos</h4>
+            <p>Asociado a la ALU; depende de cómo se codifica la información.</p>
+          </article>
+          <article class="tile tile--soft">
+            <h4>Almacenamiento</h4>
+            <p>Jerarquía de memoria con niveles de atributos específicos.</p>
+          </article>
+          <article class="tile tile--soft">
+            <h4>Transferencia de datos</h4>
+            <p>Interacción del sistema con el medio externo.</p>
+          </article>
+          <article class="tile tile--soft">
+            <h4>Control</h4>
+            <p>Gobierna las unidades; la CPU interpreta las instrucciones y las ejecuta.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="cpu">
+        <div class="section-head">
+          <span class="section-num" aria-hidden="true">05</span>
+          <h2>La CPU por dentro</h2>
+        </div>
+        <div class="grid">
+          <article class="tile">
+            <h4>Unidad de Control</h4>
+            <p>Extrae la instrucción de memoria, la decodifica y genera las señales de control.</p>
+          </article>
+          <article class="tile">
+            <h4>ALU</h4>
+            <p>Ejecuta operaciones aritméticas y lógicas con compuertas lógicas.</p>
+          </article>
+          <article class="tile">
+            <h4>Registros</h4>
+            <p>Memoria muy rápida dentro de la CPU para resultados intermedios, control y estado.</p>
+          </article>
+        </div>
+
+        <h3>Registros emblemáticos</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Registro</th>
+                <th scope="col">Función</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><b>PC</b> · Program Counter</td>
+                <td>Guarda la posición de memoria de la próxima instrucción; define el flujo lógico del programa.</td>
+              </tr>
+              <tr>
+                <td><b>IR</b> · Instruction Register</td>
+                <td>Almacena el código de máquina de la instrucción en curso.</td>
+              </tr>
+              <tr>
+                <td><b>STATUS</b></td>
+                <td>Guarda las banderas (flags) tras ejecutar una instrucción; permite saltos condicionales (branch).</td>
+              </tr>
+              <tr>
+                <td><b>Acumuladores</b></td>
+                <td>Guardan operandos y resultados de la ALU.</td>
+              </tr>
+              <tr>
+                <td><b>SP</b> · Stack Pointer</td>
+                <td>Apunta a la cima de la pila en memoria.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Ciclo de ejecución de una instrucción</h3>
+        <div class="flow">
+          <div class="flow-step">
+            <b>Instruction Fetch</b>
+            Extraer la instrucción de memoria (dirección en PC).
+          </div>
+          <div class="flow-step">
+            <b>Instruction Decode</b>
+            Decodificar e incrementar el PC.
+          </div>
+          <div class="flow-step">
+            <b>Operand Fetch</b>
+            Cargar los operandos.
+          </div>
+          <div class="flow-step">
+            <b>Execute</b>
+            Procesar en la ALU.
+          </div>
+          <div class="flow-step">
+            <b>Result Store</b>
+            Almacenar el resultado.
+          </div>
+        </div>
+        <div class="note">
+          Una <b>instrucción</b> es el conjunto de palabras de código que la CPU interpreta;
+          su formato depende del tipo de instrucción.
+        </div>
+      </section>
+
+      <section class="section" id="recursos">
+        <div class="section-head">
+          <span class="section-num" aria-hidden="true">06</span>
+          <h2>Recursos del tema</h2>
+        </div>
+        <p class="section-sub">
+          Material de estudio en PDF, videos de apoyo y enlaces complementarios.
+        </p>
+
+        <h3>Presentación en PDF</h3>
+        <div class="pdf-grid pdf-grid--single" data-pdfs="tema1"></div>
+
+        <h3>Videos relacionados</h3>
+        <div class="video-grid" data-vids="t1a,t1b"></div>
+
+        <h3>Enlaces de consulta</h3>
+        <div class="link-list">
+          <a class="link-card" href="https://www.uv.es/~bellochc/pdf/pwtic1.pdf" target="_blank" rel="noopener">
+            <span>Las TIC · Consuelo Belloch<small>Documento académico base del tema</small></span>
+          </a>
+          <a class="link-card" href="https://concepto.de/tic/" target="_blank" rel="noopener">
+            <span>Concepto.de · TIC<small>Definición, características y ejemplos</small></span>
+          </a>
+        </div>
+      </section>
+
+      <div class="pager">
+        <a class="btn btn--ghost" href="index.html" data-page="inicio">← Inicio</a>
+        <a class="btn" href="tema2.html" data-page="tema2">Tema 2: Software e IA →</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Introducción a las TIC</p>
+          <p>Tecnológico Nacional de México, Campus Pachuca.<br>Departamento de Sistemas y Computación.</p>
+          <p>Docente: Dr. Salvador Martínez Pagola.</p>
+        </div>
+        <div>
+          <p class="footer-title">Navegación</p>
+          <div class="footer-links">
+            <a href="index.html" data-page="inicio">Inicio</a>
+            <a href="tema1.html" data-page="tema1">Tema 1 · Conceptos básicos</a>
+            <a href="tema2.html" data-page="tema2">Tema 2 · Software e IA</a>
+            <a href="tema3.html" data-page="tema3">Tema 3 · Redes y acceso remoto</a>
+            <a href="tema4.html" data-page="tema4">Tema 4 · E-Commerce</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Portafolio académico · Uso educativo.</span>
+        <span>Diseño institucional · HTML5 + CSS3</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/config.js"></script>
+  <script src="assets/site.js"></script>
+</body>
+</html>
